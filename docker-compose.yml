@@ -1,6 +1,6 @@
 services:
   chesscrab:
-    image: ghcr.io/mustafabayramguven/chesscrab:latest
+    image: ghcr.io/shabyous/chesscrab:latest
     # Kendin derlemek istersen:
     # build: .
     container_name: chesscrab
